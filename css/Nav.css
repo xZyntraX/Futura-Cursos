@@ -1,0 +1,38 @@
+.navbar{
+    padding: 0 !important;
+    margin-right: 5%;
+}
+#NavConfigs{
+    position: fixed;
+    width: 100%;
+    z-index: 2;
+    background-color: #21551c;
+}
+.navbar-logo {
+    width: 160px;
+    overflow: hidden;
+    height: auto;
+}
+.nav-link.active {
+    background-color: #00ac00;
+    color: white;
+    border-radius: 5px;
+    text-align: center;
+    cursor: default;
+}
+.nav-link {
+    background-color: #00000036;
+    color: white;
+    border-radius: 5px;
+    text-align: center;
+}
+.nav-link:hover{
+    background-color: #5eff0036;
+}
+.nav-link.nav-link.active:hover { /*ta dizendo que tipo se ele encontrar um nav-link e um active faz isso pela logica irá ficar a mesma cor*/
+    background-color: #00ac00;
+}
+.text-nav-style{
+    font-size: 25px;
+    gap: 10px;
+}
