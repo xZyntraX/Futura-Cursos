@@ -1,0 +1,32 @@
+@media (max-width: 900px) {
+  .section-space {
+    padding: 82px 0;
+  }
+  .footer-grid {
+    gap: 40px;
+  }
+  .container {
+    width: min(var(--container), calc(100% - 40px));
+  }
+}
+@media (max-width: 600px) {
+  .section-space {
+    padding: 68px 0;
+  }
+  .container {
+    width: calc(100% - 36px);
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .footer-brand-block {
+    grid-column: auto;
+  }
+  .footer-bottom {
+    font-size: 11px;
+  }
+  .button {
+    width: 100%;
+  }
+}

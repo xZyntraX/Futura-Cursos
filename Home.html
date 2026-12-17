@@ -1,310 +1,526 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <title>Futura Cursos</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/General.css">
-    <div id="Notify-Div" class="toast Div-Notify" role="alert" aria-live="assertive" aria-atomic="true" >
-      <div class="toast-header" style="background-color: rgba(31, 109, 0, 0.753);">
-        <strong class="me-auto">Sistema</strong>
-        <small>agora</small>
-        <button id="BTN-Notfy" type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#087443" />
+    <meta
+      name="description"
+      content="A Futura Cursos oferece cursos presenciais e práticos para desenvolver habilidades e preparar você para novas oportunidades."
+    />
+    <title>Cursos presenciais e profissionalizantes | Futura Cursos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/pages/home.css" />
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="Home.html" aria-label="Futura Cursos — início"
+          ><img src="img/futuraavif.avif" alt="Futura Cursos"
+        /></a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav
+          class="primary-nav"
+          id="primary-nav"
+          aria-label="Navegação principal"
+        >
+          <a class="is-active" href="Home.html">Início</a>
+          <a class="" href="About.html">Sobre</a>
+          <a class="" href="Contact.html">Contato</a>
+          <a
+            class="nav-cta"
+            href="https://wa.me/c/558188201499"
+            target="_blank"
+            rel="noopener"
+            >Ver cursos <i class="fa-solid fa-arrow-up-right-from-square"></i
+          ></a>
+        </nav>
       </div>
-      <div class="toast-body" style="background-color: rgba(94, 255, 0, 0.486); color: black;">
-        <h6 id="Text-notify">Agora você será notificado sobre todos os nossos cursos e ofertas.</h6>
-      </div>
+    </header>
+    <div
+      class="toast"
+      id="site-toast"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+      hidden
+    >
+      <span class="toast-icon"><i class="fa-solid fa-circle-info"></i></span>
+      <p id="toast-message"></p>
+      <button type="button" class="toast-close" aria-label="Fechar aviso">
+        &times;
+      </button>
     </div>
-</head>
-<body id="Body-GN">
-  <!-- foi usado o BootStrap, Font-awesome e ScrollReveal -->
-    <div vw class="enabled">
-        <div vw-access-button class="active"></div>
-        <div vw-plugin-wrapper>
-          <div class="vw-plugin-top-wrapper"></div>
-        </div>
-      </div>
-
-      <nav id="NavConfigs" class="navbar navbar-expand-lg">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="Home.html" style="margin-left: 3%;">
-                <img src="img/futuraavif.avif" alt="Logo" class="navbar-logo">
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-                <div class="navbar-nav ms-auto text-nav-style navbar">
-                    <a class="nav-link text-white active" aria-current="page" href="#">Inicio</a>
-                    <a class="nav-link text-white" href="About.html">Sobre</a>
-                    <a class="nav-link text-white" href="Contact.html">Contatos</a>
-                </div>
-            </div>
-        </div>
-    </nav>
-    
-    <div class="Main-Start">
-      <div class="Main-Start-IMG">
-        <div id="carouselExampleDark" class="carousel carousel-dark slide carousel-Div" data-bs-ride="carousel">
-            <div class="carousel-inner">
-                <div class="carousel-item active" data-bs-interval="5000">
-                    <img src="img/certificados.avif" class="d-block w-100" alt="...">
-                    <div class="carousel-caption d-md-block MS-Config">
-                        <h1>Seu futuro depende de conhecimento aqui é o lugar</h1>
-                        <p>Cursos presenciais e interativos para transformar sua carreira.</p>
-                    </div>
-                </div>
-                <div class="carousel-item" data-bs-interval="5000">
-                    <img src="img/pirrainha.avif" class="d-block w-100" alt="...">
-                    <div class="carousel-caption d-md-block MS-Config">
-                        <h1>Desenvolva habilidades que transformam vidas</h1>
-                        <p>Cursos inovadores para uma carreira de sucesso.</p>
-                    </div>
-                </div>
-                <div class="carousel-item" data-bs-interval="5000">
-                    <img src="img/Education.png" class="d-block w-100" alt="...">
-                    <div class="carousel-caption d-md-block MS-Config">
-                        <h1>Educação que inspira, transforma e realiza</h1>
-                        <p>Transforme sua carreira com nossos cursos presenciais e interativos.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>  
-    
-        <div class="Start-div">
-            <div class="Start-Text">
-                <h1 style="text-shadow: 0px 5px 10px #5eff00; font-weight: bolder;">Seu futuro profissional começa aqui!</h1>
-                <br>
-                <p>Oferecemos uma ampla gama de cursos presenciais nas áreas de Informática e Tecnologia, Design Gráfico, Saúde, Profissionalizantes e Idiomas, atendendo a jovens, adolescentes, adultos e crianças. Aprenda de forma interativa e prática com nossos instrutores especializados, garantindo uma experiência educacional enriquecedora e personalizada.</p>
-            </div>
-            <div class="Start-IMG">
-                <img src="img/Alunos.avif" alt="">
-            </div>
-        </div>
-        <div class="Start-div2">
-            <div class="Start-div2-efect">
-                <h1 style="text-shadow: 4px 4px 1px #000000;">Descubra qual curso</h1>
-                <p style="text-shadow: 3px 3px 2px #000000;">Combina mais com você.</p>
-            </div>
-        </div>
-        <div class="Start-Cursos">
-            <br>
-            <div class="Cursos-Text">
-                <h1>Nossos Cursos</h1>
-            </div>
-            <div class="vazio"></div>
-            <div class="Cursos-Itens">
-                <div class="card Itens">
-                    <img src="img/informaticaJV.jpeg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text">Informática Essencial</p>
-                    </div>
-                  </div>
-                  <div class="card Itens">
-                    <img src="img/informaticaKids.jpeg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text">informatica Kids</p>
-                    </div>
-                  </div>
-                  <div class="card Itens">
-                    <img src="img/informaticaKids.jpeg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text">Design Gráfico</p>
-                    </div>
-                  </div>
-                  <div class="card Itens">
-                    <img src="img/gestao.jpeg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text">Gestão em (TI)</p>
-                    </div>
-                  </div>
-                  <div class="card Itens">
-                    <img src="img/Ingles.jpeg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text">Inglês</p>
-                    </div>
-                  </div>
-                  <div class="card Itens">
-                    <img src="img/InglesKids.jpeg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text">Inglês Kids</p>
-                    </div>
-                  </div>
-                  <div class="card Itens">
-                    <img src="img/RotinasAdm.jpeg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text">Rotinas Administrativas</p>
-                    </div>
-                  </div>
-                  <div class="card Itens">
-                    <img src="img/Secretariado.jpeg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text">Secretariado</p>
-                    </div>
-                  </div>
-                  <div class="card Itens">
-                    <img src="img/Contabilidade.jpeg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text">Contabilidade</p>
-                    </div>
-                  </div>
-                  <div class="card Itens">
-                    <img src="img/Produção de Açúcar e Alcool.jpeg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text">Produção de Açúcar e Alcool</p>
-                    </div>
-                  </div>
-                  <div class="card Itens">
-                    <img src="img/Auxiliar de Saúde Bucal.jpeg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text">Auxiliar de Saúde Bucal</p>
-                    </div>
-                  </div>
-                  <div class="card Itens">
-                    <img src="img/Atendente de Farmácia.jpeg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text">Atendente de Farmácia</p>
-                    </div>
-                  </div>
-                  <div class="card Itens">
-                    <img src="img/Operador de Caixa.jpeg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text">Operador de Caixa</p>
-                    </div>
-                  </div>
-            </div>
-            <br>
-            <div class="Cursos-Inscrevasse-Div">
-                <a href="https://wa.me/c/558188201499" class="btn btn-success custom-btn">
-                    Inscreva-se agora <i id="CID-logo" class="fa-solid fa-right-long"></i>
-                </a>                
-            </div>
-            <br>
-        </div>
-        <div id="Div-Start-PQ" class="Start-div2">
-          <div id="DSP-Div">
-              <h1 id="PQ-H1">Porque escolher</h1>
-              <p id="Text-Princi">Futura Cursos</p>
-              <br>
-              <p id="Text-Resum">
-                Na Futura Cursos, valorizamos o aprendizado prático e personalizado. Nossos cursos são desenvolvidos para atender às necessidades específicas de cada aluno, proporcionando um ambiente de aprendizado dinâmico e interativo. Além disso, contamos com uma equipe de professores dedicados e materiais didáticos atualizados.
-              </p>
-          </div>
-        </div>
-        <div class="About-Us">
-          <div id="Div-AU">
-            <h1>
-              Sobre a Futura Cursos
-            </h1>
-            <br>
+    <main id="main">
+      <section class="hero-section">
+        <div class="hero-glow hero-glow-one"></div>
+        <div class="hero-glow hero-glow-two"></div>
+        <div class="container hero-layout">
+          <div class="hero-copy reveal">
+            <span class="eyebrow"
+              ><span class="eyebrow-dot"></span> Aprendizado que acompanha o seu
+              ritmo</span
+            >
+            <h1>Seu próximo passo começa com <span>conhecimento.</span></h1>
             <p>
-              Destaque no cenário regional de educação, a história da Futura Cursos começou em 2006 como fruto da experiência de seu presidente e fundador Rafael Alvares com a sua primeira empresa a X-Games.
+              Desenvolva habilidades, descubra novos caminhos e prepare-se para
+              oportunidades com cursos presenciais e uma experiência de
+              aprendizado próxima de você.
             </p>
-            <p id="AU-p-Variable">
-              O negócio, uma rede de produtos de informática e Lan House que figurou entre as 50 melhores de Pernambuco, com a evolução da Internet e do Mercado Digital se tornou commodity e a decisão foi de fechar as portas.
+            <div class="hero-actions">
+              <a
+                class="button button-primary"
+                href="https://wa.me/c/558188201499"
+                target="_blank"
+                rel="noopener"
+                >Encontre seu curso <i class="fa-solid fa-arrow-right"></i></a
+              ><a class="button button-ghost" href="About.html"
+                >Conheça a Futura</a
+              >
+            </div>
+            <div class="hero-note">
+              <span class="note-icon"
+                ><i class="fa-solid fa-location-dot"></i></span
+              ><span
+                ><strong>Aprenda de perto</strong
+                ><small
+                  >Atendimento presencial em Jaboatão dos Guararapes</small
+                ></span
+              >
+            </div>
+          </div>
+          <div class="hero-visual reveal reveal-delay">
+            <div class="hero-image-main">
+              <img
+                src="img/Alunos.avif"
+                alt="Alunos em ambiente de aprendizagem"
+              />
+            </div>
+            <div class="hero-image-accent">
+              <img
+                src="img/ContatoEstudante2.jpeg"
+                alt="Estudante utilizando computador"
+              />
+            </div>
+            <div class="floating-card">
+              <span class="floating-icon"
+                ><i class="fa-solid fa-lightbulb"></i></span
+              ><span
+                ><strong>Aprender fazendo</strong
+                ><small>Conhecimento para a vida</small></span
+              >
+            </div>
+            <div class="visual-orbit"></div>
+          </div>
+        </div>
+        <div class="container hero-bottom">
+          <span>CONHECIMENTO</span><span class="hero-line"></span
+          ><span>PRÁTICA</span><span class="hero-line"></span
+          ><span>OPORTUNIDADES</span>
+        </div>
+      </section>
+      <section class="intro-section section-space">
+        <div class="container intro-grid">
+          <div class="section-heading reveal">
+            <span class="eyebrow eyebrow-green">Futura Cursos</span>
+            <h2>
+              Mais do que aprender. <span>É se preparar para o futuro.</span>
+            </h2>
+          </div>
+          <div class="intro-copy reveal">
+            <p>
+              Oferecemos cursos presenciais em áreas como Informática e
+              Tecnologia, Design Gráfico, Saúde, Profissionalizantes e Idiomas,
+              atendendo crianças, jovens e adultos.
             </p>
-            <br>
-            <a href="About.html" class="btn btn-primary" tabindex="-1" role="button" aria-disabled="true">Leia mais</a>
+            <p>
+              Aprenda de forma interativa e prática, com acompanhamento e uma
+              experiência pensada para apoiar sua evolução.
+            </p>
+            <a class="text-link" href="About.html"
+              >Saiba mais sobre nós <i class="fa-solid fa-arrow-right"></i
+            ></a>
           </div>
-          <div id="Div-AU2">
-            <img src="img/homem-de-negocios-apontando-para-o-latera.avif" class="img-fluid" alt="">
+        </div>
+      </section>
+      <section class="courses-section section-space" id="cursos">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <span class="eyebrow eyebrow-green">Explore possibilidades</span>
+            <h2>Encontre um curso para <span>chamar de seu.</span></h2>
+            <p>Conheça algumas das áreas de formação disponíveis na Futura.</p>
           </div>
-        </div>
-        <div id="Avaliation">
-            <div id="left">
-              <h1>CONFIRA ALGUMAS DE NOSSAS <strong style="color: rgb(30, 148, 0);">AVALIAÇÕES RECENTES.</strong></h1>
-            </div>
-            <div id="right">
-                <div class="Perfil-Card">
-                  <img src="img/PerfilTest.jpeg" alt="">
-                  <div class="Card-Content">
-                      <p>Amei, cursos de otima qualidade <strong style="color: yellow; font-size: large; text-shadow: 1px 1px 10px black;">★★★★★</strong> </p>
-                  </div>
-                  <h4>- Amanda Luiza</h4>
-                </div>
-                <div class="Perfil-Card">
-                  <img src="https://lh3.googleusercontent.com/a-/ALV-UjVtw_GaTLx45e83YT5ysJ63VNfYAu_lQZZ1wkWjJYo3jPMeYpxz=w90-h90-p-rp-mo-br100" alt="">
-                  <div class="Card-Content">
-                      <p>Aspectos positivos Qualidade. <strong style="color: yellow; font-size: large; text-shadow: 1px 1px 10px black;">★★★★★</strong></p>
-                  </div>
-                  <h4>- Gabriel Uloz</h4>
-                </div>
-                <div class="Perfil-Card">
-                  <img src="https://lh3.googleusercontent.com/a-/ALV-UjWc004-GLrp-u70X5RFuoETARhKTm8obTMBXCynPPbE3RqUr3o7xg=w75-h75-p-rp-mo-br100" alt="">
-                  <div class="Card-Content">
-                      <p><strong style="color: yellow; font-size: large; text-shadow: 1px 1px 10px black;">★★★★★</strong></p>
-                  </div>
-                  <h4>- Cybelly Maximiano</h4>
-                </div>
-            </div>
-        </div>
-        <br>
-        <div class="contact">
-            <h2>Precisa de ajuda? Fale conosco</h2>
-            <div class="Contact-Div">
-                <div class="left"></div>
-                <div class="right">
-                  <h2 style="color: black;">Contate-nos</h2>
-                  <input id="Name-CTT" type="text" class="Inputs" placeholder="Seu nome">
-                  <input id="Email-CTT" type="email" class="Inputs" placeholder="Seu email">
-                  <input id="Fone-CTT" type="number" class="Inputs" placeholder="Telefone">
-                  <textarea id="MSG-CTT" placeholder="Mensagem" class="Inputs"></textarea>
-                  <button id="BTN-CTT" class="btnCTT">Enviar</button>
-                </div>
-    
-            </div>
-        </div>
-        <br>
-    </div>
-    <br>
-    <footer>
-      <div id="footer_content">
-          <div id="footer_contacts">
-              <h1>Futura Cursos</h1>
-              <p>Seja a mudança que você deseja ver.</p>
-
-              <div id="footer_social_media">
-                  <a href="https://www.instagram.com/futura.cursos/" class="footer-link" id="instagram">
-                      <i class="fa-brands fa-instagram"></i>
-                  </a>
-
-                  <a href="https://wa.me/c/558188201499" class="footer-link" id="whatsapp">
-                      <i class="fa-brands fa-whatsapp"></i>
-                  </a>
+          <div class="course-grid">
+            <article class="course-card reveal">
+              <img
+                src="img/informaticaJV.jpeg"
+                alt="Curso de Informática Essencial"
+                loading="lazy"
+              />
+              <div class="course-content">
+                <span class="course-tag">Tecnologia</span>
+                <h3>Informática Essencial</h3>
+                <p>
+                  Desenvolva conhecimentos fundamentais para o dia a dia
+                  digital.
+                </p>
               </div>
+            </article>
+            <article class="course-card reveal">
+              <img
+                src="img/informaticaKids.jpeg"
+                alt="Curso de Informática Kids"
+                loading="lazy"
+              />
+              <div class="course-content">
+                <span class="course-tag">Infantil</span>
+                <h3>Informática Kids</h3>
+                <p>
+                  Primeiros passos no universo da tecnologia de forma educativa.
+                </p>
+              </div>
+            </article>
+            <article class="course-card reveal">
+              <img
+                src="img/Design.jpeg"
+                alt="Curso de Design Gráfico"
+                loading="lazy"
+              />
+              <div class="course-content">
+                <span class="course-tag">Criatividade</span>
+                <h3>Design Gráfico</h3>
+                <p>
+                  Explore ferramentas e conceitos para transformar ideias em
+                  imagens.
+                </p>
+              </div>
+            </article>
+            <article class="course-card reveal">
+              <img
+                src="img/gestao.jpeg"
+                alt="Curso de Gestão em TI"
+                loading="lazy"
+              />
+              <div class="course-content">
+                <span class="course-tag">Tecnologia</span>
+                <h3>Gestão em TI</h3>
+                <p>
+                  Conheça fundamentos de organização e gestão na área de
+                  tecnologia.
+                </p>
+              </div>
+            </article>
+            <article class="course-card reveal">
+              <img src="img/Ingles.jpeg" alt="Curso de Inglês" loading="lazy" />
+              <div class="course-content">
+                <span class="course-tag">Idiomas</span>
+                <h3>Inglês</h3>
+                <p>
+                  Amplie suas possibilidades desenvolvendo uma nova habilidade.
+                </p>
+              </div>
+            </article>
+            <article class="course-card reveal">
+              <img
+                src="img/InglesKids.jpeg"
+                alt="Curso de Inglês Kids"
+                loading="lazy"
+              />
+              <div class="course-content">
+                <span class="course-tag">Infantil</span>
+                <h3>Inglês Kids</h3>
+                <p>
+                  Contato com o idioma em uma experiência adequada para
+                  crianças.
+                </p>
+              </div>
+            </article>
+            <article class="course-card reveal">
+              <img
+                src="img/RotinasAdm.jpeg"
+                alt="Curso de Rotinas Administrativas"
+                loading="lazy"
+              />
+              <div class="course-content">
+                <span class="course-tag">Profissionalizante</span>
+                <h3>Rotinas Administrativas</h3>
+                <p>
+                  Conheça atividades e processos do ambiente administrativo.
+                </p>
+              </div>
+            </article>
+            <article class="course-card reveal">
+              <img
+                src="img/Secretariado.jpeg"
+                alt="Curso de Secretariado"
+                loading="lazy"
+              />
+              <div class="course-content">
+                <span class="course-tag">Profissionalizante</span>
+                <h3>Secretariado</h3>
+                <p>
+                  Desenvolva habilidades de organização e apoio administrativo.
+                </p>
+              </div>
+            </article>
+            <article class="course-card reveal">
+              <img
+                src="img/Contabilidade.jpeg"
+                alt="Curso de Contabilidade"
+                loading="lazy"
+              />
+              <div class="course-content">
+                <span class="course-tag">Profissionalizante</span>
+                <h3>Contabilidade</h3>
+                <p>Aprenda conceitos essenciais da área contábil.</p>
+              </div>
+            </article>
+            <article class="course-card reveal">
+              <img
+                src="img/Produção de Açúcar e Alcool.jpeg"
+                alt="Curso de Produção de Açúcar e Álcool"
+                loading="lazy"
+              />
+              <div class="course-content">
+                <span class="course-tag">Industrial</span>
+                <h3>Produção de Açúcar e Álcool</h3>
+                <p>Conheça processos relacionados ao setor sucroenergético.</p>
+              </div>
+            </article>
+            <article class="course-card reveal">
+              <img
+                src="img/Auxiliar de Saúde Bucal.jpeg"
+                alt="Curso de Auxiliar de Saúde Bucal"
+                loading="lazy"
+              />
+              <div class="course-content">
+                <span class="course-tag">Saúde</span>
+                <h3>Auxiliar de Saúde Bucal</h3>
+                <p>Conheça as rotinas de apoio em ambientes de saúde bucal.</p>
+              </div>
+            </article>
+            <article class="course-card reveal">
+              <img
+                src="img/Atendente de Farmácia.jpeg"
+                alt="Curso de Atendente de Farmácia"
+                loading="lazy"
+              />
+              <div class="course-content">
+                <span class="course-tag">Saúde</span>
+                <h3>Atendente de Farmácia</h3>
+                <p>
+                  Desenvolva conhecimentos para atuar no atendimento
+                  farmacêutico.
+                </p>
+              </div>
+            </article>
+            <article class="course-card reveal">
+              <img
+                src="img/Operador de Caixa.jpeg"
+                alt="Curso de Operador de Caixa"
+                loading="lazy"
+              />
+              <div class="course-content">
+                <span class="course-tag">Profissionalizante</span>
+                <h3>Operador de Caixa</h3>
+                <p>Aprenda fundamentos de atendimento e operação de caixa.</p>
+              </div>
+            </article>
           </div>
-
-          <div id="footer_subscribe">
-              <h3>Não perca nossas atualizações!</h3>
-
+          <div class="section-action">
+            <a
+              class="button button-primary"
+              href="https://wa.me/c/558188201499"
+              target="_blank"
+              rel="noopener"
+              >Consultar cursos e turmas <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section class="feature-section section-space">
+        <div class="container feature-layout">
+          <div class="feature-image reveal">
+            <img
+              src="img/homem-de-negocios-apontando-para-o-latera.avif"
+              alt="Profissional apresentando possibilidades de carreira"
+              loading="lazy"
+            />
+            <div class="feature-image-label">
+              <i class="fa-solid fa-seedling"></i
+              ><span>O seu desenvolvimento em primeiro lugar</span>
+            </div>
+          </div>
+          <div class="feature-copy reveal">
+            <span class="eyebrow">Por que escolher a Futura?</span>
+            <h2>Aprendizado próximo, <span>prático e humano.</span></h2>
+            <p>
+              Na Futura Cursos, valorizamos o aprendizado prático e
+              personalizado. Nossos cursos são desenvolvidos para atender às
+              necessidades dos alunos, em um ambiente dinâmico e interativo.
+            </p>
+            <ul class="feature-list">
+              <li>
+                <i class="fa-solid fa-check"></i
+                ><span
+                  ><strong>Acompanhamento próximo</strong
+                  ><small
+                    >Orientação durante sua jornada de aprendizagem.</small
+                  ></span
+                >
+              </li>
+              <li>
+                <i class="fa-solid fa-check"></i
+                ><span
+                  ><strong>Experiência prática</strong
+                  ><small
+                    >Conteúdos conectados a habilidades do cotidiano.</small
+                  ></span
+                >
+              </li>
+              <li>
+                <i class="fa-solid fa-check"></i
+                ><span
+                  ><strong>Opções para diferentes fases</strong
+                  ><small
+                    >Formações para crianças, jovens e adultos.</small
+                  ></span
+                >
+              </li>
+            </ul>
+            <a class="text-link" href="About.html"
+              >Conheça nossa história <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section class="testimonials-section section-space">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <span class="eyebrow eyebrow-green">Quem aprende com a gente</span>
+            <h2>Experiências que <span>inspiram.</span></h2>
+            <p>Veja alguns comentários de quem já conhece a Futura Cursos.</p>
+          </div>
+          <div class="testimonial-grid">
+            <article class="testimonial-card reveal">
+              <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+              <p>“Amei, cursos de ótima qualidade.”</p>
+              <strong>Amanda Luiza</strong>
+            </article>
+            <article class="testimonial-card reveal">
+              <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+              <p>“Aspectos positivos: qualidade.”</p>
+              <strong>Gabriel Uloz</strong>
+            </article>
+            <article class="testimonial-card reveal">
+              <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
               <p>
-                Digite seu e-mail para ficar por dentro dos nossos cursos e ofertas.
+                Uma avaliação positiva de quem compartilhou sua experiência com
+                a Futura.
               </p>
-
-              <div id="input_group">
-                  <input type="email" id="Email-Footer" placeholder="Digite seu email">
-                  <button id="BTN-Foo">
-                      <i class="fa-regular fa-envelope"></i>
-                  </button>
-              </div>
+              <strong>Cybelly Maximiano</strong>
+            </article>
           </div>
+        </div>
+      </section>
+      <section class="cta-section">
+        <div class="container cta-inner">
+          <div>
+            <span class="eyebrow">Vamos dar o próximo passo?</span>
+            <h2>Seu futuro não precisa esperar.</h2>
+            <p>
+              Converse com nossa equipe e descubra qual curso combina com seus
+              objetivos.
+            </p>
+          </div>
+          <a
+            class="button button-light"
+            href="https://wa.me/c/558188201499"
+            target="_blank"
+            rel="noopener"
+            >Fale com a Futura <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-block">
+          <a class="footer-brand" href="Home.html"
+            ><img src="img/futuraavif.avif" alt="Futura Cursos"
+          /></a>
+          <p>
+            Conhecimento que abre caminhos. Aprenda, desenvolva habilidades e
+            construa seu futuro.
+          </p>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/futura.cursos/"
+              aria-label="Instagram da Futura Cursos"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-instagram"></i></a
+            ><a
+              href="https://wa.me/c/558188201499"
+              aria-label="WhatsApp da Futura Cursos"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h2>Navegue</h2>
+          <a href="Home.html">Início</a><a href="About.html">Sobre nós</a
+          ><a href="Contact.html">Contato</a>
+        </div>
+        <div class="footer-news">
+          <h2>Fique por dentro</h2>
+          <p>
+            Quer conhecer turmas e novidades? Fale com nossa equipe pelo
+            WhatsApp.
+          </p>
+          <a
+            class="button button-light"
+            href="https://wa.me/c/558188201499"
+            target="_blank"
+            rel="noopener"
+            >Conhecer oportunidades <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
       </div>
-
-      <div class="footer_copyright">
-          &#169
-          2024 todos os direitos reservados
+      <div class="container footer-bottom">
+        <span
+          >© <span data-current-year>2026</span> Futura Cursos. Todos os
+          direitos reservados.</span
+        ><span>Educação para transformar possibilidades.</span>
       </div>
     </footer>
-    <script src="js/Form.js"></script>
-    <script src="js/General.js"></script>
-    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
-    <script>
-      new window.VLibras.Widget('https://vlibras.gov.br/app');
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+    <div class="enabled" vw>
+      <div class="active" vw-access-button></div>
+      <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+    <script src="js/vlibras.js" defer></script>
+  </body>
 </html>

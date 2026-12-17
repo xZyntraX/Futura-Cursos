@@ -1,172 +1,256 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Futura Cursos</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/General.css">
-    <div id="Notify-Div" class="toast Div-Notify" role="alert" aria-live="assertive" aria-atomic="true" >
-        <div class="toast-header" style="background-color: rgba(31, 109, 0, 0.753);">
-          <strong class="me-auto">Sistema</strong>
-          <small>agora</small>
-          <button id="BTN-Notfy" type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#087443" />
+    <meta
+      name="description"
+      content="A Futura Cursos oferece cursos presenciais e práticos para desenvolver habilidades e preparar você para novas oportunidades."
+    />
+    <title>Sobre nós | Futura Cursos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/pages/about.css" />
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body data-page="about">
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="Home.html" aria-label="Futura Cursos — início"
+          ><img src="img/futuraavif.avif" alt="Futura Cursos"
+        /></a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav
+          class="primary-nav"
+          id="primary-nav"
+          aria-label="Navegação principal"
+        >
+          <a class="" href="Home.html">Início</a>
+          <a class="is-active" href="About.html">Sobre</a>
+          <a class="" href="Contact.html">Contato</a>
+          <a
+            class="nav-cta"
+            href="https://wa.me/c/558188201499"
+            target="_blank"
+            rel="noopener"
+            >Ver cursos <i class="fa-solid fa-arrow-up-right-from-square"></i
+          ></a>
+        </nav>
+      </div>
+    </header>
+    <div
+      class="toast"
+      id="site-toast"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+      hidden
+    >
+      <span class="toast-icon"><i class="fa-solid fa-circle-info"></i></span>
+      <p id="toast-message"></p>
+      <button type="button" class="toast-close" aria-label="Fechar aviso">
+        &times;
+      </button>
+    </div>
+    <main id="main">
+      <section class="page-hero">
+        <div class="container page-hero-inner">
+          <span class="eyebrow">Nossa essência</span>
+          <h1>Educação que abre <span>novos caminhos.</span></h1>
+          <p>
+            Conheça a história, os princípios e a proposta de ensino da Futura
+            Cursos.
+          </p>
+          <div class="breadcrumb">
+            <a href="Home.html">Início</a
+            ><i class="fa-solid fa-chevron-right"></i><span>Sobre</span>
+          </div>
         </div>
-        <div class="toast-body" style="background-color: rgba(94, 255, 0, 0.486); color: black;">
-          <h6 id="Text-notify">Agora você será notificado sobre todos os nossos cursos e ofertas.</h6>
+      </section>
+      <section class="about-story section-space">
+        <div class="container about-story-grid">
+          <div class="about-photo reveal">
+            <img
+              src="img/Alunos2.avif"
+              alt="Alunos em ambiente de estudo"
+              loading="lazy"
+            />
+            <div class="photo-stamp">
+              <strong>2006</strong><span>O início da nossa história</span>
+            </div>
+          </div>
+          <div class="about-copy reveal">
+            <span class="eyebrow eyebrow-green">Nossa história</span>
+            <h2>
+              Uma trajetória movida por <span>tecnologia e educação.</span>
+            </h2>
+            <p>
+              Destaque no cenário regional de educação, a história da Futura
+              Cursos começou em 2006 como fruto da experiência de seu presidente
+              e fundador Rafael Alvares com sua primeira empresa, a X-Games.
+            </p>
+            <p>
+              O negócio, uma rede de produtos de informática e Lan House que
+              figurou entre as 50 melhores de Pernambuco, acompanhou as
+              transformações da internet e do mercado digital. Com esse cenário,
+              surgiu a decisão de seguir um novo caminho.
+            </p>
+            <p>
+              Entusiasta da tecnologia e da inovação, Rafael fundou a Futura
+              Cursos com o intuito de atender à demanda do mercado por
+              profissionais qualificados.
+            </p>
+            <p>
+              A Futura nasceu como uma escola de informática. Questionando o
+              modelo tradicional de educação da época, inovou na maneira de
+              ensinar jovens e adultos.
+            </p>
+            <p>
+              Desde o início, adotou um sistema híbrido de ensino, unindo a
+              figura do educador a recursos tecnológicos e permitindo que alunos
+              de uma mesma sala aprendessem no próprio ritmo.
+            </p>
+            <p>
+              Hoje, a proposta continua valorizando aulas, recursos de
+              aprendizagem e o apoio de orientadores em sala.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="values-section section-space">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <span class="eyebrow eyebrow-green">O que nos guia</span>
+            <h2>Nossos <span>princípios.</span></h2>
+            <p>Os pilares que orientam a experiência de aprendizagem.</p>
+          </div>
+          <div class="values-grid">
+            <article class="value-card reveal">
+              <span class="value-icon"
+                ><i class="fa-solid fa-book-open"></i
+              ></span>
+              <h3>Qualidade de ensino</h3>
+              <p>
+                Oferecemos cursos presenciais e interativos em diferentes áreas,
+                com foco no desenvolvimento dos alunos.
+              </p>
+            </article>
+            <article class="value-card reveal">
+              <span class="value-icon"
+                ><i class="fa-solid fa-chalkboard-user"></i
+              ></span>
+              <h3>Professores experientes</h3>
+              <p>
+                Contamos com uma equipe preparada para auxiliar os alunos em seu
+                aprendizado e desenvolvimento.
+              </p>
+            </article>
+            <article class="value-card reveal">
+              <span class="value-icon"
+                ><i class="fa-solid fa-people-group"></i
+              ></span>
+              <h3>Ambiente acolhedor</h3>
+              <p>
+                Buscamos proporcionar um espaço estimulante, onde todos possam
+                aprender e se expressar.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="cta-section">
+        <div class="container cta-inner">
+          <div>
+            <span class="eyebrow">Faça parte dessa história</span>
+            <h2>Vamos construir seu próximo capítulo?</h2>
+            <p>
+              Estamos prontos para ajudar você a encontrar uma nova
+              possibilidade.
+            </p>
+          </div>
+          <a class="button button-light" href="Contact.html"
+            >Entre em contato <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-block">
+          <a class="footer-brand" href="Home.html"
+            ><img src="img/futuraavif.avif" alt="Futura Cursos"
+          /></a>
+          <p>
+            Conhecimento que abre caminhos. Aprenda, desenvolva habilidades e
+            construa seu futuro.
+          </p>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/futura.cursos/"
+              aria-label="Instagram da Futura Cursos"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-instagram"></i></a
+            ><a
+              href="https://wa.me/c/558188201499"
+              aria-label="WhatsApp da Futura Cursos"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h2>Navegue</h2>
+          <a href="Home.html">Início</a><a href="About.html">Sobre nós</a
+          ><a href="Contact.html">Contato</a>
+        </div>
+        <div class="footer-news">
+          <h2>Fique por dentro</h2>
+          <p>
+            Quer conhecer turmas e novidades? Fale com nossa equipe pelo
+            WhatsApp.
+          </p>
+          <a
+            class="button button-light"
+            href="https://wa.me/c/558188201499"
+            target="_blank"
+            rel="noopener"
+            >Conhecer oportunidades <i class="fa-solid fa-arrow-right"></i
+          ></a>
         </div>
       </div>
-</head>
-<body id="Body-About">
-    <div vw class="enabled">
-        <div vw-access-button class="active"></div>
-        <div vw-plugin-wrapper>
-          <div class="vw-plugin-top-wrapper"></div>
-        </div>
+      <div class="container footer-bottom">
+        <span
+          >© <span data-current-year>2026</span> Futura Cursos. Todos os
+          direitos reservados.</span
+        ><span>Educação para transformar possibilidades.</span>
+      </div>
+    </footer>
+    <div class="enabled" vw>
+      <div class="active" vw-access-button></div>
+      <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
     </div>
-    
-    <nav id="NavConfigs" class="navbar navbar-expand-lg">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="Home.html" style="margin-left: 3%;">
-                <img src="img/futuraavif.avif" alt="Logo" class="navbar-logo">
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-                <div class="navbar-nav ms-auto text-nav-style navbar">
-                    <a class="nav-link text-white" href="Home.html">Inicio</a>
-                    <a class="nav-link text-white active" href="#">Sobre</a>
-                    <a class="nav-link text-white" aria-current="page" href="Contact.html">Contatos</a>
-                </div>
-            </div>
-        </div>
-    </nav>
-    <div id="About-page-Main" class="Main-Start" style="height: auto !important;">
-        <div id="About-page">
-            <br>
-            <h1>Sobre a Futura Cursos</h1>
-            <br>
-            <p>
-                Destaque no cenário regional de educação, a história da Futura Cursos começou em 2006 como fruto da experiência de seu presidente e fundador Rafael Alvares com a sua primeira empresa a X-Games.
-            </p>
-            <br>
-            <p>
-                O negócio, uma rede de produtos de informática e Lan House que figurou entre as 50 melhores de Pernambuco, com a evolução da Internet e do Mercado Digital se tornou commodity e a decisão foi de fechar as portas.
-            </p>
-            <br>
-            <p>
-                Entusiasta da tecnologia e da inovação, e hoje um empreendedor admirado e reconhecido Rafael fundou a Futura Cursos no intuito de atender à demanda do mercado por profissionais qualificados.
-            </p>
-            <br>
-            <p>
-                A Futura nasceu como uma escola de informática.
-            </p>
-            <br>
-            <p>
-                Questionando o modelo tradicional de educação da época, a escola inovou na maneira de ensinar jovens e adultos.
-            </p>
-            <br>
-            <p>
-                Já no início, adotou o sistema híbrido de ensino, que une a figura do educador a recursos tecnológicos e possibilita que alunos de uma mesma sala aprendam no seu próprio ritmo.
-            </p>
-            <br>
-            <p>
-                Apostamos na nossa expertise em educação para oferecer aulas individuais, no computador e com o apoio de orientadores em sala de aula, de forma revolucionária e eficiente.
-            </p>
-        </div>
-        <br>
-        <h1>Nossos princípios</h1>
-        <br>
-        <div id="About-Selections">
-            <div id="Itens-Princi" class="card text-center mb-3">
-                <div class="card-body">
-                <i class="fa-solid fa-book"></i>
-                <br>
-                <div>
-                    <h5 class="card-title">Qualidade de ensino</h5>
-                    <p class="card-text">
-                        Oferecemos cursos presenciais e interativos de informática, design gráfico, inglês e muitos outros para jovens, adultos e adolescentes, com qualidade de ensino garantida.
-                    </p>    
-                </div>           
-                </div>
-              </div>
-            <div id="Itens-Princi" class="card text-center mb-3">
-                <div class="card-body">
-                <i class="fa-solid fa-earth-americas"></i>
-                <br>
-                <div>
-                    <h5 class="card-title">Professores experientes</h5>
-                    <p class="card-text">
-                        Contamos com uma equipe de professores experientes e qualificados, prontos para auxiliar os alunos em seu aprendizado e desenvolvimento.
-                    </p>    
-                </div>           
-                </div>
-              </div>
-            <div id="Itens-Princi" class="card text-center mb-3">
-                <div class="card-body">
-                <i class="fa-solid fa-users"></i>
-                <br>
-                <div>
-                    <h5 class="card-title">Ambiente acolhedor</h5>
-                    <p class="card-text">
-                        Proporcionamos um ambiente acolhedor e estimulante, onde os alunos se sentem confortáveis para aprender e se expressar.
-                    </p>    
-                </div>           
-                </div>
-              </div>
-        </div>
-        <br>
-        <div id="Div-About">
-            <a href="Contact.html" class="btn btn-primary" tabindex="-1" role="button" aria-disabled="true">Entre em contato</a>
-        </div>
-        <br>
-    </div>
-    <br>
-    <footer>
-        <div id="footer_content">
-            <div id="footer_contacts">
-                <h1>Futura Cursos</h1>
-                <p>Seja a mudança que você deseja ver.</p>
-  
-                <div id="footer_social_media">
-                    <a href="https://www.instagram.com/futura.cursos/" class="footer-link" id="instagram">
-                        <i class="fa-brands fa-instagram"></i>
-                    </a>
-  
-                    <a href="https://wa.me/c/558188201499" class="footer-link" id="whatsapp">
-                        <i class="fa-brands fa-whatsapp"></i>
-                    </a>
-                </div>
-            </div>
-  
-            <div id="footer_subscribe">
-                <h3>Não perca nossas atualizações!</h3>
-  
-                <p>
-                  Digite seu e-mail para ficar por dentro dos nossos cursos e ofertas.
-                </p>
-  
-                <div id="input_group">
-                    <input type="email" id="Email-Footer" placeholder="Digite seu email">
-                    <button id="BTN-Foo">
-                        <i class="fa-regular fa-envelope"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-  
-        <div class="footer_copyright">
-            &#169
-            2024 todos os direitos reservados
-        </div>
-      </footer>
-    <script src="js/About.js"></script>
-    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
-    <script>
-        new window.VLibras.Widget('https://vlibras.gov.br/app');
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+    <script src="js/vlibras.js" defer></script>
+  </body>
 </html>
